@@ -68,3 +68,26 @@ You are in Mud School#3768, 299884849
 You are in Mud School#3768, 299884849
 ```
 It looks like the big number increases as the little one does.  A few places it jumps.  It's probably a list of all objects, like some shop items got created shortly after creating the shop.
+
+My own copy looks like this in the start room:
+```
+  room = {
+    info = {
+      coord = {
+        cont = 0,
+        id = 0,
+        x = -1,
+        y = -1
+      },
+      desc = "Brand new database room! You need to change this text with the MODIFY ROOM command.  
+If your character is not an Archon, pick up the book you see here and read it immediately!",
+      details = "",
+      exits = {},
+      id = "START",
+      name = "New Room",
+      num = 79219778,
+      terrain = "city",
+      zone = "New Area"
+    }
+  }
+```
