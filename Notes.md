@@ -32,7 +32,7 @@ and then 1 north of that
   num = 299884817,
 ```
 
-* `info.coord.x` and `.y`: neighboring rooms are also -1,-1, this is not like northwest of 0,0   I assume this is a default meaning the creator did not set coordinates.  TODO: check if this is set to anything else in rooms beyond the newbie area, or on the stock CoffeeMud, or just look up help files and see if they have the ability to set this.
+* `info.coord.x` and `.y`: neighboring rooms are also -1,-1, this is not like northwest of 0,0   I assume this is a default meaning the creator did not set coordinates.  TODO: check if this is set to anything else in rooms beyond the newbie area, or on the stock CoffeeMud, or just look up help files and see if they have the ability to set this.  Might the game have something where these coordinates only apply when you're inside of a grid type of area sailing or something?
 * `info.coord.cont = 0` - continent? if so then is zero unset or is it the first in a list indexed at zero?
 * `info.coord.id = 0` -- ???
 * `info.id = "Mud School#3700"` is this just the room number within the zone? Will it always match zone? Is 3700 unique game-wide or zone-wide? Neighboring rooms appear to be 37xx
@@ -68,6 +68,7 @@ You are in Mud School#3768, 299884849
 You are in Mud School#3768, 299884849
 ```
 It looks like the big number increases as the little one does.  A few places it jumps.  It's probably a list of all objects, like some shop items got created shortly after creating the shop.
+I believe they use diku style vnums for objects in handcrafted data files and then those are imported into the database with the other number.
 
 My own copy looks like this in the start room:
 ```
